@@ -1,5 +1,5 @@
 import { MutableRefObject, useEffect, useLayoutEffect, useRef } from 'react';
-import useForceUpdate from 'use-force-update';
+import useForceUpdate from '../../hooks/use-force-update';
 import useViewport from '../../hooks/use-viewport';
 import leftPad from '../../utils/left-pad';
 

@@ -1,6 +1,5 @@
-/// <reference types="resize-observer-browser" />
 import { useEffect, useMemo } from 'react';
-import useForceUpdate from 'use-force-update';
+import useForceUpdate from './use-force-update';
 
 export default function useViewport(): [number, number] {
   const forceUpdate: VoidFunction = useForceUpdate();

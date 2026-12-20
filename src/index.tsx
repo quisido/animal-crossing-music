@@ -1,11 +1,14 @@
 import { StrictMode } from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 import App from './components/app';
 import './index.css';
 
-ReactDOM.render(
+const root: ReturnType<typeof createRoot> = createRoot(
+  document.getElementById('root') as HTMLElement,
+);
+
+root.render(
   <StrictMode>
     <App />
   </StrictMode>,
-  document.getElementById('root'),
 );
